@@ -14,7 +14,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 4.9
-      - run: gradle setupCIWorkspace build --no-daemon
+      - run: gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: unlimitedtp-jar
